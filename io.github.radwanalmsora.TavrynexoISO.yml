@@ -20,5 +20,6 @@ modules:
     config-opts:
       - -DCMAKE_BUILD_TYPE=Release
     sources:
-      - type: dir
-        path: ../..
+      - type: git
+        url: https://github.com/radwanalmsora/TavrynexoISO.git
+        tag: v1.0.0
